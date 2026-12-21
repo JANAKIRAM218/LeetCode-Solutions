@@ -5,9 +5,12 @@ public:
         int count=0;
         int i=0;
         int j=0;
+        if(k<=1){
+            return 0;
+        }
         while(j<nums.size()){
            product*=nums[j];
-           while(product>=k && i<=j){
+           while(i<nums.size() && product>=k){
             product/=nums[i];
             i++;
            }
